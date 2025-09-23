@@ -1,0 +1,58 @@
+/* ---------- CARD PRINCIPAL ---------- */
+.card-jogador {
+  background: #111827;               /* fundo cinza escuro */
+  color: #e5e7eb;                    /* texto claro */
+  border: 1px solid #1f2937;         /* borda discreta */
+  border-radius: 16px;               /* cantos mais arredondados */
+  padding: 24px;                     /* espaço interno maior */
+  width: 320px;                      /* largura maior (antes era 260px) */
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card-jogador:hover {
+  transform: translateY(-4px);       /* levanta o card ao passar o mouse */
+  box-shadow: 0 10px 24px rgba(0,0,0,0.35); /* sombra mais forte */
+}
+
+/* ---------- CABEÇALHO DO CARD ---------- */
+.cj-cabecalho {
+  display: flex;                     /* coloca imagem e texto lado a lado */
+  align-items: center;               /* alinha verticalmente */
+  gap: 16px;                         /* espaço maior entre imagem e texto */
+  margin-bottom: 14px;               /* espaço abaixo do cabeçalho */
+}
+
+/* ---------- IMAGEM DO JOGADOR ---------- */
+.cj-imagem {
+  width: 90px;                       /* imagem maior (antes 60px) */
+  height: 90px;
+  border-radius: 50%;                /* formato circular */
+  object-fit: cover;                 /* ajusta a imagem sem distorcer */
+  border: 3px solid #243045;         /* borda mais grossa */
+}
+
+/* ---------- TEXTO PRINCIPAL ---------- */
+.cj-info .cj-nome {
+  margin: 0;
+  font-size: 1.3rem;                 /* nome maior (antes 1.05rem) */
+}
+
+/* ---------- ETIQUETA DA POSIÇÃO ---------- */
+.cj-etiqueta {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 12px;                 /* mais espaçamento interno */
+  border-radius: 999px;              /* estilo pílula */
+  font-size: 0.9rem;                 /* fonte um pouco maior */
+  background: rgba(59,130,246,0.15); /* azul translúcido */
+  color: #9ca3af;
+  border: 1px solid #22314a;
+}
+
+/* ---------- INFORMAÇÕES DO RODAPÉ ---------- */
+.cj-meta {
+  display: flex;                     /* time e avaliação lado a lado */
+  justify-content: space-between;    /* um em cada lado */
+  font-size: 1rem;                   /* texto um pouco maior (antes 0.95rem) */
+  margin-top: 14px;                  /* espaço acima do rodapé */
+}
